@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Punika Shrestha – Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional resume of Punika Shrestha, Computer Science student at SUNY Brockport.">
+  <meta name="author" content="Punika Shrestha">
+  <style>
+    :root {
+      --accent: #00aaff;
+      --bg: #0a0a0f;
+      --card: #14141c;
+      --text: #f0f0f0;
+    }
+    body {
+      margin: 0; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
+    }
+    header {
+      text-align: center; padding: 90px 20px 50px;
+      background: linear-gradient(160deg,#00111f,#081f2f,#0b2942);
+    }
+    header img {
+      width: 110px; height: 110px; border-radius: 50%;
+      border: 2px solid var(--accent); box-shadow: 0 0 15px rgba(0,170,255,0.4);
+    }
+    h1 { font-size: 2rem; margin: 15px 0 5px; }
+    p.tagline { font-size: 1.1rem; color: #a0a0a0; }
+
+    nav { margin-top: 30px; }
+    nav a {
+      text-decoration: none; color: var(--text); background: var(--card);
+      padding: 10px 20px; margin: 0 8px; border-radius: 8px;
+      transition: background .2s, transform .2s, box-shadow .2s;
+    }
+    nav a:hover {
+      background: var(--accent); color: #000; transform: translateY(-2px);
+      box-shadow: 0 0 10px rgba(0,170,255,.6);
+    }
+
+    main {
+      max-width: 900px; margin: 70px auto; padding: 40px 25px;
+    }
+
+    h2 {
+      color: var(--accent); border-left: 4px solid var(--accent);
+      padding-left: 10px; font-size: 1.4rem; margin-top: 60px;
+    }
+
+    .card {
+      background: var(--card); border-radius: 12px; padding: 25px;
+      margin-top: 25px; box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    ul { list-style-type: none; padding-left: 0; }
+    li { margin-bottom: 12px; }
+
+    strong { color: var(--accent); }
+
+    footer {
+      text-align: center; color: #aaa; padding: 50px 0 25px;
+      border-top: 1px solid #222;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="Punika Shrestha Logo">
+    <h1>Punika Shrestha</h1>
+    <p class="tagline">Computer Science Student · SUNY Brockport</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="coursework.html">Coursework</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Education</h2>
+      <div class="card">
+        <ul>
+          <li><strong>B.S. in Computer Science</strong> – SUNY Brockport (Expected 2026)</li>
+          <li><strong>Computer Science Coursework</strong> – University of Idaho (2022–2024)</li>
+          <li><strong>High School Diploma</strong> – Brihaspati Vidya Sadan, Nepal (2022)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Dining Services Assistant – Student Manager</strong>, Brockport ASC (2025–Present)<br>Supervising operations, training staff, maintaining service quality.</li>
+          <li><strong>Resident Assistant</strong>, University of Idaho (2022–2024)<br>Supported residents, organized events, and fostered a positive community.</li>
+          <li><strong>Supervisor</strong>, Swaa Mart / Café Corner, Nepal (2020–2022)<br>Managed teams, handled transactions, introduced digital systems.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <ul>
+          <li>Languages: Java, Python, C, HTML, CSS, SQL</li>
+          <li>Tools: Linux, Git, VS Code, Packet Tracer, VirtualBox</li>
+          <li>Concepts: OOP, Web Development, Cybersecurity, Database Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Soft Skills</h2>
+      <div class="card">
+        <ul>
+          <li>Problem Solving and Analytical Thinking</li>
+          <li>Team Leadership and Communication</li>
+          <li>Adaptability and Time Management</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Punika Shrestha · <a href="mailto:punicashrestha@gmail.com">Email</a> | 
+    <a href="#">LinkedIn</a> | 
+    <a href="#">GitHub</a>
+  </footer>
+</body>
+</html>

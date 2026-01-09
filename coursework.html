@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Punika Shrestha Coursework</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coursework and academic progress of Punika Shrestha, Computer Science student at SUNY Brockport.">
+  <meta name="author" content="Punika Shrestha">
+  <style>
+    :root {
+      --accent: #00aaff;
+      --bg: #0a0a0f;
+      --card: #14141c;
+      --text: #f0f0f0;
+    }
+    body {
+      margin: 0; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
+    }
+    header {
+      text-align: center; padding: 90px 20px 50px;
+      background: linear-gradient(160deg,#00111f,#081f2f,#0b2942);
+    }
+    header img {
+      width: 110px; height: 110px; border-radius: 50%;
+      border: 2px solid var(--accent); box-shadow: 0 0 15px rgba(0,170,255,0.4);
+    }
+    h1 { font-size: 2rem; margin: 15px 0 5px; }
+    p.tagline { font-size: 1.1rem; color: #a0a0a0; }
+
+    nav { margin-top: 30px; }
+    nav a {
+      text-decoration: none; color: var(--text); background: var(--card);
+      padding: 10px 20px; margin: 0 8px; border-radius: 8px;
+      transition: background .2s, transform .2s, box-shadow .2s;
+    }
+    nav a:hover {
+      background: var(--accent); color: #000; transform: translateY(-2px);
+      box-shadow: 0 0 10px rgba(0,170,255,.6);
+    }
+
+    main {
+      max-width: 900px; margin: 70px auto; padding: 40px 25px;
+    }
+
+    h2 {
+      color: var(--accent); border-left: 4px solid var(--accent);
+      padding-left: 10px; font-size: 1.4rem; margin-top: 60px;
+    }
+
+    .course-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px; margin-top: 25px;
+    }
+
+    .card {
+      background: var(--card); border-radius: 12px; padding: 25px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 0 15px rgba(0,170,255,0.3); }
+
+    strong { color: var(--accent); }
+
+    footer {
+      text-align: center; color: #aaa; padding: 50px 0 25px;
+      border-top: 1px solid #222;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="Punika Shrestha Logo">
+    <h1>Punika Shrestha</h1>
+    <p class="tagline">Computer Science Student · SUNY Brockport</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="coursework.html">Coursework</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Core Coursework – SUNY Brockport</h2>
+      <div class="course-grid">
+        <div class="card"><strong>CSC 117</strong><br>Introduction to Web Development (IP Fall 2025)</div>
+        <div class="card"><strong>CSC 219</strong><br>Programming in C (IP Fall 2025)</div>
+        <div class="card"><strong>CSC 312</strong><br>Cybersecurity (IP Fall 2025)</div>
+        <div class="card"><strong>CSC 423</strong><br>Web Application Development (IP Fall 2025)</div>
+        <div class="card"><strong>CSC 427</strong><br>Software Engineering (IP Fall 2025)</div>
+        <div class="card"><strong>CSC 446</strong><br>Cloud Computing (IP Fall 2025)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Completed Coursework</h2>
+      <div class="course-grid">
+        <div class="card"><strong>CSC 203</strong><br>Problem Solving with Objects (A Spring 2023)</div>
+        <div class="card"><strong>CSC 205</strong><br>Data Structures (C Fall 2023)</div>
+        <div class="card"><strong>CSC 209</strong><br>UNIX Tools (A Spring 2024)</div>
+        <div class="card"><strong>CSC 356</strong><br>Life in the Digital Age (A Spring 2025)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Electives</h2>
+      <div class="course-grid">
+        <div class="card"><strong>CSC 435</strong><br>Data Analysis & Project Modeling (B+ Spring 2025)</div>
+        <div class="card"><strong>CIS 422</strong><br>Design & Implementation of DBMS (B+ Spring 2025)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Math & Science Foundation</h2>
+      <div class="course-grid">
+        <div class="card"><strong>MTH 201</strong><br>Calculus I (D Spring 2023)</div>
+        <div class="card"><strong>MTH 481</strong><br>Discrete Mathematics II (A Spring 2025)</div>
+        <div class="card"><strong>ESC 119</strong><br>Introduction to Planet Earth (A Fall 2023)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>General Education Highlights</h2>
+      <div class="course-grid">
+        <div class="card"><strong>JRB 219</strong><br>Advertising & Consumer Culture (IP Fall 2025)</div>
+        <div class="card"><strong>PHL 102</strong><br>Introduction to Ethics (A Fall 2023)</div>
+        <div class="card"><strong>PSH 110</strong><br>Introduction to Psychology (P Fall 2023)</div>
+        <div class="card"><strong>PHI 235</strong><br>ZIP Codes, Community & Health (IP Fall 2025)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Academic Focus</h2>
+      <p>Through diverse coursework in Computer Science, mathematics, and general education, I’ve built a balanced skill set combining analytical problem-solving, coding, and creative design. My goal is to use technology to create intuitive, effective solutions that improve daily life.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Punika Shrestha · <a href="mailto:punicashrestha@gmail.com">Email</a> | 
+    <a href="#">LinkedIn</a> | 
+    <a href="#">GitHub</a>
+  </footer>
+</body>
+</html>
